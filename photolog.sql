@@ -6,8 +6,9 @@
 CREATE DATABASE IF NOT EXISTS photolog CHARACTER SET utf8mb4;
 
 -- アプリ用ユーザー（db_config.php の user/password と合わせる）
-CREATE USER IF NOT EXISTS 'staff'@'localhost' IDENTIFIED BY 'password';
-GRANT ALL PRIVILEGES ON photolog.* TO 'staff'@'localhost';
+-- ホストを '%' にすると、別のサーバー（Webサーバなど）からも接続できる
+CREATE USER IF NOT EXISTS 'staff'@'%' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON photolog.* TO 'staff'@'%';
 FLUSH PRIVILEGES;
 
 USE photolog;

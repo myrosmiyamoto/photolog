@@ -7,8 +7,7 @@
  *  - Amazon RDS を使う場合      : host を RDS のエンドポイントにする
  */
 return [
-    // 'host'     => 'localhost',       // RDS の場合は 'xxxx.rds.amazonaws.com' などに変更
-    'host'     => 'database',
+    'host'     => '',       // RDS の場合は 'xxxx.rds.amazonaws.com' などに変更
     'port'     => 3306,              // MySQL の標準ポート（通常は変更不要）
     'dbname'   => 'photolog',
     'user'     => 'staff',
