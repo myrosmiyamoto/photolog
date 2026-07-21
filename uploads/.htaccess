@@ -1,0 +1,16 @@
+# uploads/ はユーザーがアップロードした画像の保存先です。
+# 万一 .php 等がアップロードされても「実行されない」ようにしておく安全策です。
+# （画像は <img src> で参照するだけなので、実行は不要）
+
+# PHP を無効化（PHP を Apache モジュールで動かしている場合）
+# <IfModule mod_php.c>
+#     php_admin_flag engine off
+# </IfModule>
+# <IfModule mod_php7.c>
+#     php_admin_flag engine off
+# </IfModule>
+
+# 念のため、スクリプト系の実行ハンドラを無効化
+<FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|cgi|asp|sh)$">
+    Require all denied
+</FilesMatch>

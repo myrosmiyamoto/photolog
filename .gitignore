@@ -1,0 +1,10 @@
+# アップロードされた画像は追跡しない（同梱サンプルと .htaccess のみ管理する）
+/uploads/*
+!/uploads/.htaccess
+!/uploads/sample1.png
+!/uploads/sample2.png
+!/uploads/sample3.png
+
+# OS が作る不要ファイル
+.DS_Store
+Thumbs.db
